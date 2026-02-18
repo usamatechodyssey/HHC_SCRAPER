@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+
+# Secrets or config files (if any)
+.env
+cookie_consent.json  # Agar ismein session data hai to ignore karein
+
+# Scraped data files
+*.csv
+*.json
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
