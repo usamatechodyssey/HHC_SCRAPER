@@ -2,19 +2,53 @@
 venv/
 .venv/
 env/
+ENV/
 
-# Python cache
+# Python cache & compiled files
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Secrets or config files (if any)
+# 🔥 CRITICAL CACHE & LARGE FILES (Enterprise Fix)
+model_cache/            # 80MB local AI model (SentenceTransformer)
+*.pkl                   # Pickle cache (embeddings, etc.)
+*.joblib
+*.h5
+*.onnx
+
+# Secrets & Configs
 .env
-cookie_consent.json  # Agar ismein session data hai to ignore karein
+*.env
+.env.*
+cookie_consent.json     # Agar ismein session data hai to ignore karein
+secrets.json
+*.pem
+*.key
 
-# Scraped data files
+# Scraped Data & Logs (Output files)
 *.csv
+pocketvalue_*.csv        # Explicitly ignore all pocketvalue outputs
 *.json
 *.log
+*.xlsx
 
-# OS files
+# WebDriver / Browser Drivers (Auto-downloaded)
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+drivers/
+
+# OS / IDE specific
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific temp
+temp/
+tmp/
+debug_*.py               # If you create debug scripts, ignore them unless committed
