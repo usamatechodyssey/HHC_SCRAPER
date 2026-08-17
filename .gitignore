@@ -52,3 +52,6 @@ Thumbs.db
 temp/
 tmp/
 debug_*.py               # If you create debug scripts, ignore them unless committed
+model_cache/
+logs/
+*.pkl
